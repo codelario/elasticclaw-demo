@@ -115,3 +115,6 @@ npm test -- --run
 5. Open Pull Request against `main`
 
 Use [Conventional Commits](https://www.conventionalcommits.org/) for commit messages (`feat:`, `fix:`, `chore:`, etc.).
+# ElasticClaw -
+
+Copyright (c) 2026 Nimble
